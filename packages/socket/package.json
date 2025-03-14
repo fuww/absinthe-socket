@@ -29,7 +29,7 @@
     "utils"
   ],
   "dependencies": {
-    "@babel/runtime": "7.2.0",
+    "@babel/runtime": "7.26.10",
     "@jumpn/utils-array": "0.3.4",
     "@jumpn/utils-composite": "0.7.0",
     "@jumpn/utils-graphql": "0.6.0",
